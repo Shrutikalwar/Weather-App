@@ -1,5 +1,5 @@
 :root{
-  --bg:#0b1220; --card:#121a2b; --muted:yellow; --text:#e9eefc; --accent:#041126; --accent-2:#c30a66;
+  --bg:#0b1220; --card:#121a2b; --muted:rgb(45, 209, 59); --text:#e9eefc; --accent:#041126; --accent-2:#c30a66;
 }
 *{box-sizing:border-box}
 body{
